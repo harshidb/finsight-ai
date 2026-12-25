@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+# local data
+*.db
+*.sqlite*
+data/
+*.log
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.DS_Store
+.streamlit/secrets.toml
